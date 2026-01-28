@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1769454541191,
+    "email": "Krayolinkisten7@gmail.com",
+    "phone": "0673429856",
+    "employer": "Krayolin",
+    "loanAmount": "1000",
+    "payslip_path": "1769454541176_payslip.pdf",
+    "id_doc_path": "1769454541181_id_doc.pdf",
+    "bank_statement_path": "1769454541185_bank_statement.pdf",
+    "created_at": "2026/01/26, 21:09:01"
+  },
+  {
+    "id": "1769496076446",
+    "email": "tom@gmail.com",
+    "phone": "0123456789",
+    "employer": "sdf",
+    "loanAmount": "1000",
+    "payslip_path": "1769496076409-131112241.pdf",
+    "id_doc_path": "1769496076423-350066453.pdf",
+    "bank_statement_path": "1769496076433-267924575.pdf",
+    "created_at": "2026/01/27, 08:41:16"
+  }
+]

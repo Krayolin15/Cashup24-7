@@ -1,0 +1,417 @@
+/* Custom Styles for Cashup 24/7 */
+
+:root {
+
+    --gold: #BFA05A;
+
+    --navy: #0F172A;
+
+    --navy-dark: #0A101F;
+
+}
+
+
+
+body {
+
+    background-color: var(--navy);
+
+    color: white;
+
+}
+
+
+/* Glassmorphism Classes */
+
+.nav-glass {
+
+    background: rgba(255, 255, 255, 0.03);
+
+    backdrop-filter: blur(15px);
+
+    -webkit-backdrop-filter: blur(15px);
+
+}
+
+
+
+.glass {
+
+    background: rgba(15, 23, 42, 0.6);
+
+    backdrop-filter: blur(20px);
+
+}
+
+
+
+/* Colors & Accents */
+
+.gold-text { color: var(--gold); }
+
+.gold-border { border: 1px solid rgba(191, 160, 90, 0.3); }
+
+.gold-gradient {
+
+    background: linear-gradient(135deg, #BFA05A 0%, #8E733E 100%);
+
+}
+
+
+
+/* Hero & Calculator Styling */
+
+.hero-bg {
+
+    background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 1)),
+
+                url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=1973');
+
+    background-size: cover;
+
+    background-position: center;
+
+}
+
+
+
+.calculator-card {
+
+    background: rgba(255, 255, 255, 0.05);
+
+    backdrop-filter: blur(10px);
+
+}
+
+
+
+/* Premium Slider Logic */
+
+.premium-slider::-webkit-slider-thumb {
+
+    -webkit-appearance: none;
+
+    height: 24px;
+
+    width: 24px;
+
+    border-radius: 50%;
+
+    background: var(--gold);
+
+    cursor: pointer;
+
+    box-shadow: 0 0 15px rgba(191, 160, 90, 0.6);
+
+    border: 2px solid white;
+
+}
+
+
+
+/* Form Styles */
+
+.input-field {
+
+    width: 100%;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    padding: 1rem;
+
+    border-radius: 0.75rem;
+
+    color: white;
+
+    outline: none;
+
+    transition: 0.3s;
+
+}
+
+
+
+.input-field:focus {
+
+    border-color: var(--gold);
+
+}
+
+
+
+.upload-zone {
+
+    border: 2px dashed rgba(191, 160, 90, 0.3);
+
+    padding: 2.5rem;
+
+    border-radius: 1rem;
+
+    text-align: center;
+
+    position: relative;
+
+    transition: 0.3s;
+
+}
+
+
+
+.upload-zone:hover {
+
+    border-color: var(--gold);
+
+    background: rgba(191, 160, 90, 0.05);
+
+}
+
+
+
+/* Stepper Dots */
+
+.step-item {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    color: #4B5563;
+
+}
+
+
+
+.step-item.active { color: var(--gold); }
+
+
+
+.step-item .dot {
+
+    width: 2.5rem;
+
+    height: 2.5rem;
+
+    border-radius: 50%;
+
+    background: #1E293B;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 0.5rem;
+
+    font-weight: bold;
+
+}
+
+
+
+.step-item.active .dot {
+
+    background: var(--gold);
+
+    color: #0F172A;
+
+}
+
+
+
+/* Buttons */
+
+.btn-gold-full {
+
+    width: 100%;
+
+    background: linear-gradient(135deg, #BFA05A 0%, #8E733E 100%);
+
+    color: #0F172A;
+
+    padding: 1rem;
+
+    border-radius: 0.75rem;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+
+}
+
+
+
+.btn-outline {
+
+    width: 100%;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    padding: 1rem;
+
+    border-radius: 0.75rem;
+
+    font-weight: 700;
+
+}
+
+
+
+/* Display Logic */
+
+.step-content { display: none; }
+
+.step-content.active { display: block; animation: fadeIn 0.5s ease; }
+
+
+
+@keyframes fadeIn {
+
+    from { opacity: 0; transform: translateY(10px); }
+
+    to { opacity: 1; transform: translateY(0); }
+
+}
+
+
+
+:root { --gold: #BFA05A; --navy: #0F172A; }
+
+body { background-color: var(--navy); color: white; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+
+
+
+.nav-glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(15px); border: 1px solid rgba(191, 160, 90, 0.2); }
+
+.gold-text { color: var(--gold); }
+
+.gold-border { border: 1px solid rgba(191, 160, 90, 0.3); }
+
+.gold-gradient { background: linear-gradient(135deg, #BFA05A 0%, #8E733E 100%); color: #0F172A; }
+
+
+
+.hero-bg {
+
+    background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 1)),
+
+                url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80');
+
+    background-size: cover;
+
+}
+
+
+
+.calculator-card, .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(20px); }
+
+
+
+.premium-slider::-webkit-slider-thumb {
+
+    -webkit-appearance: none; height: 22px; width: 22px; border-radius: 50%;
+
+    background: var(--gold); cursor: pointer; border: 3px solid white;
+
+}
+
+
+
+.input-field {
+
+    width: 100%; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1);
+
+    padding: 1.2rem; border-radius: 1rem; color: white; outline: none; transition: 0.3s;
+
+}
+
+.input-field:focus { border-color: var(--gold); background: rgba(255, 255, 255, 0.08); }
+
+
+
+.upload-zone {
+
+    border: 2px dashed rgba(191, 160, 90, 0.4); padding: 2rem; border-radius: 1rem;
+
+    text-align: center; transition: 0.3s;
+
+}
+
+.upload-zone:hover { background: rgba(191, 160, 90, 0.05); border-color: var(--gold); }
+
+
+
+.step-item { display: flex; flex-direction: column; align-items: center; color: #475569; transition: 0.3s; }
+
+.step-item.active { color: var(--gold); }
+
+.step-item .dot {
+
+    width: 40px; height: 40px; border-radius: 50%; background: #1E293B;
+
+    display: flex; align-items: center; justify-content: center; margin-bottom: 8px; font-weight: bold;
+
+}
+
+.step-item.active .dot { background: var(--gold); color: #0F172A; box-shadow: 0 0 15px rgba(191, 160, 90, 0.4); }
+
+
+
+.btn-gold-full { width: 100%; background: var(--gold); color: #0F172A; padding: 1.2rem; border-radius: 1rem; font-weight: 700; transition: 0.3s; }
+
+.btn-gold-full:hover { opacity: 0.9; transform: translateY(-2px); }
+
+.btn-outline { width: 100%; border: 1px solid rgba(255, 255, 255, 0.1); padding: 1.2rem; border-radius: 1rem; }
+
+
+
+.step-content { display: none; }
+
+.step-content.active { display: block; animation: slideUp 0.4s ease-out; }
+
+
+
+@keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+
+
+/* Contact Section Enhancements */
+
+.gold-bg {
+
+    background-color: var(--gold);
+
+}
+
+
+
+.glass-overlay {
+
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.9), transparent);
+
+}
+
+
+
+#contact {
+
+    border-top: 1px solid rgba(191, 160, 90, 0.1);
+
+}
+
+
+
+/* Ensure the image container looks premium */
+
+.rounded-3xl {
+
+    border-radius: 1.5rem;
+
+}
+
+
+

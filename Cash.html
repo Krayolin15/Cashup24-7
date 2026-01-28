@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Apply for quick, secure personal loans with CashUp 24/7. Get instant approval and same-day payouts. Your trusted financial partner in South Africa."><meta name="description" content="Apply for quick, secure personal loans with CashUp 24/7. Get instant approval and same-day payouts. Your trusted financial partner in Mount Edgecombe.">
+    <meta name="keywords" content="cash loans, payday loans, quick loans South Africa, secure loan portal, cashup 247, personal loans durban">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="author" content="CashUp 24/7">
+    <meta name="geo.region" content="ZA-KZN">
+    <meta name="geo.placename" content="Mount Edgecombe, Durban">
+    <meta name="geo.position" content="-29.7046;31.0415">
+    <meta name="ICBM" content="-29.7046, 31.0415">
+    <meta name="theme-color" content="#0F172A"> <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <title>Cashup 24/7 | Premium Loan Solutions</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cash.css">
+</head>
+<body class="bg-[#0F172A] text-white font-['Inter'] antialiased">
+
+    <nav class="nav-glass fixed top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-6xl z-50 rounded-full px-8 py-4 flex justify-between items-center gold-border shadow-2xl">
+        <div class="logo text-2xl font-bold tracking-tighter text-white">
+            CASHUP <span class="gold-text">24/7</span>
+        </div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-light text-gray-300">
+            <a href="#home" class="hover:text-[#BFA05A] transition">Home</a>
+            <a href="#portal" class="hover:text-[#BFA05A] transition">How it Works</a>
+            <a href="#contact" class="hover:text-[#BFA05A] transition">Contact</a>
+        </div>
+        <a href="#portal" class="gold-gradient px-6 py-2 rounded-full font-bold text-sm hover:scale-105 transition transform">
+            APPLY NOW
+        </a>
+    </nav>
+
+    <header class="hero-bg min-h-screen flex flex-col items-center justify-center px-4 text-center" id="home">
+        <h1 class="font-['Playfair_Display'] text-5xl md:text-7xl mb-6 text-white leading-tight">
+            Elite Liquidity. <br>
+            <span class="gold-text">Tailored for You.</span>
+        </h1>
+
+        <div class="calculator-card p-8 rounded-3xl w-full max-w-2xl gold-border shadow-2xl mt-8">
+            <div class="flex justify-between mb-4">
+                <span class="text-sm uppercase tracking-widest text-gray-400">Loan Amount</span>
+                <span class="text-2xl font-bold gold-text" id="loanDisplay">R1000</span>
+            </div>
+
+            <input type="range" id="loanSlider" name="loanAmount" min="500" max="4000" step="100" value="1000" 
+                   class="premium-slider w-full h-1 bg-gray-700 rounded-lg appearance-none cursor-pointer mb-8">
+
+            <div class="grid grid-cols-2 gap-4 mb-4 text-left">
+                <div class="border-r border-gray-700">
+                    <p class="text-xs text-gray-400 uppercase">Term</p>
+                    <p class="text-xl font-semibold text-white">30 Days</p>
+                </div>
+                <div class="pl-4">
+                    <p class="text-xs text-gray-400 uppercase">Total Repayment</p>
+                    <p class="text-xl font-semibold gold-text" id="repaymentDisplay">R1150.00</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="portal" class="py-24 px-4 bg-[#0F172A]">
+        <div class="max-w-4xl mx-auto">
+            
+            <div id="applicationFormContainer" class="form-container glass p-8 md:p-12 rounded-3xl gold-border shadow-2xl">
+                
+                <div class="flex justify-between mb-12">
+                    <div class="step-item active" id="dot1"><div class="dot">1</div><span>Contact</span></div>
+                    <div class="step-item" id="dot2"><div class="dot">2</div><span>Work</span></div>
+                    <div class="step-item" id="dot3"><div class="dot">3</div><span>Vault</span></div>
+                </div>
+
+                <form id="loanForm">
+                    <div id="step1" class="step-content active">
+                        <h3 class="text-2xl mb-6 font-semibold text-white">Contact Information</h3>
+                        <div class="space-y-4">
+                            <input type="email" name="email" required class="input-field" placeholder="Email Address">
+                            <input type="tel" name="phone" required class="input-field" placeholder="Contact Number (+27)">
+                            <button type="button" onclick="nextStep(2)" class="btn-gold-full">NEXT: EMPLOYMENT</button>
+                        </div>
+                    </div>
+
+                    <div id="step2" class="step-content">
+                        <h3 class="text-2xl mb-6 font-semibold text-white">Employment Status</h3>
+                        <div class="space-y-4">
+                            <input type="text" name="employer" required class="input-field" placeholder="Company Name / Username">
+                            
+                            <label class="upload-zone block cursor-pointer">
+                                <span class="text-gray-400" id="file-label-1">Upload Proof of Employment (PDF/JPG)</span>
+                                <input type="file" name="payslip" required class="hidden" onchange="updateFileName(this, 'file-label-1')">
+                            </label>
+
+                            <div class="flex space-x-4">
+                                <button type="button" onclick="nextStep(1)" class="btn-outline">BACK</button>
+                                <button type="button" onclick="nextStep(3)" class="btn-gold-full">NEXT: DOCUMENTS</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="step3" class="step-content">
+                        <h3 class="text-2xl mb-6 font-semibold text-white">Secure Document Vault</h3>
+                        <div class="grid md:grid-cols-2 gap-4 mb-6">
+                            <label class="upload-zone block cursor-pointer text-center">
+                                <span class="text-xs text-gray-400" id="file-label-2">Upload SA ID</span>
+                                <input type="file" name="id_doc" required class="hidden" onchange="updateFileName(this, 'file-label-2')">
+                            </label>
+                            
+                            <label class="upload-zone block cursor-pointer text-center">
+                                <span class="text-xs text-gray-400" id="file-label-3">3-Month Bank Statement</span>
+                                <input type="file" name="bank_statement" required class="hidden" onchange="updateFileName(this, 'file-label-3')">
+                            </label>
+                        </div>
+
+                        <label class="flex items-start space-x-3 mb-8 text-sm text-gray-400">
+                            <input type="checkbox" required class="mt-1 accent-[#BFA05A]">
+                            <span>I consent to a credit check as per POPIA regulations.</span>
+                        </label>
+
+                        <div class="flex space-x-4">
+                            <button type="button" onclick="nextStep(2)" class="btn-outline">BACK</button>
+                            <button type="submit" class="btn-gold-full">SUBMIT APPLICATION</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <div id="successMessage" class="hidden glass p-12 rounded-3xl gold-border text-center">
+                <div class="text-6xl mb-6">✅</div>
+                <h2 class="text-3xl font-bold gold-text mb-4">Application Received</h2>
+                <p class="text-gray-300">Your documents are being securely processed. An agent from our Mount Edgecombe office will contact you shortly.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-4 bg-[#0A101F]">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div>
+                        <h2 class="text-4xl font-['Playfair_Display'] text-white mb-4">Visit Our Offices</h2>
+                        <p class="text-gray-400">Located in the heart of Mount Edgecombe, our doors are open for professional consultations.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full gold-gradient flex items-center justify-center text-navy font-bold">📍</div>
+                            <div>
+                                <p class="text-xs text-gray-500 uppercase tracking-widest">Address</p>
+                                <p class="text-white font-semibold">Kingfisher Office Park, Block B1</p>
+                                <p class="text-gray-400 text-sm">Mount Edgecombe, Durban</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 rounded-full gold-gradient flex items-center justify-center text-navy font-bold">📞</div>
+                            <div>
+                                <p class="text-xs text-gray-500 uppercase tracking-widest">Admin Support</p>
+                                <p class="text-white font-semibold">Contact Krayolin</p>
+                                <p class="gold-text font-bold">+27631134833 </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <div class="absolute -inset-1 gold-gradient rounded-3xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                    <div class="relative overflow-hidden rounded-3xl gold-border">
+                        <img src="https://images.prop24.com/338760791" alt="Kingfisher Office Park" class="w-full h-[400px] object-cover transform transition duration-500 hover:scale-105">
+                        <div class="absolute bottom-0 left-0 right-0 p-6 glass-overlay bg-gradient-to-t from-[#0A101F] to-transparent">
+                            <p class="text-white font-bold tracking-widest">Kingfisher Office Park, Mount Edgecombe</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center border-t border-gray-900 bg-[#0A101F]">
+    <div class="max-w-6xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-gray-600 text-xs uppercase tracking-widest">
+                © 2026 Cashup 24/7. All documents encrypted and stored locally.
+            </p>
+            
+            <button onclick="openAdminPortal()" class="group flex items-center space-x-2 text-gray-500 hover:text-[#BFA05A] transition duration-300 text-xs font-semibold tracking-widest">
+                <span class="w-8 h-[1px] bg-gray-800 group-hover:bg-[#BFA05A] transition-all"></span>
+                <span>STAFF ACCESS</span>
+                <span class="opacity-0 group-hover:opacity-100 transition-opacity">🔒</span>
+            </button>
+        </div>
+    </div>
+</footer>
+
+    <script src="cash.js"></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  "name": "CashUp 24/7",
+  "url": "https://www.yourdomain.co.za",
+  "logo": "https://www.yourdomain.co.za/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kingfisher Office Park",
+    "addressLocality": "Mount Edgecombe",
+    "addressRegion": "KZN",
+    "addressCountry": "ZA"
+  },
+  "description": "Secure digital loan application portal offering fast financial solutions in South Africa.",
+  "openingHours": "Mo-Su 00:00-24:00"
+}
+</script>
+</body>
+</html>
